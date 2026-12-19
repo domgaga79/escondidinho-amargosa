@@ -1,5 +1,8 @@
 # Escondidinho Amargosa
 
+[![PHP - sintaxe](https://github.com/domgaga79/escondidinho-amargosa/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/escondidinho-amargosa/actions/workflows/php-lint.yml)
+
+
 Sistema de cardápio digital e gestão de pedidos desenvolvido pela Bacuri Digital.
 
 **Endereço cadastrado:** https://escondidinhoamargosa.bacuridigital.com
@@ -17,3 +20,7 @@ O repositório não representa uma instalação completa. Antes de qualquer impl
 ## Portfólio
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
+
+## Validação automatizada
+
+O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
