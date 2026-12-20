@@ -1,0 +1,10 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^7.5"
+    },
+    "config": {
+        "platform": {
+            "php": "7.4.34"
+        }
+    }
+}
